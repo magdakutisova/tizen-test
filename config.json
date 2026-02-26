@@ -1,0 +1,12 @@
+{
+  "tv-wrapper-config": {
+    "tizen": {
+      "enabled": true,
+      "url": "https://files.nangu.tv/apps3/nangu/browser-preview/cernam/tizen/"
+    },
+    "webos": {
+      "enabled": true,
+      "url": "https://files.nangu.tv/apps3/nangu/browser-preview/cernam/webos/"
+    }
+  }
+}
